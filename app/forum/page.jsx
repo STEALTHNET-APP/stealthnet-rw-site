@@ -39,7 +39,7 @@ export default function ForumPage() {
           <h1>Форум</h1>
           <p>
             Установка и настройка STEALTHNET, ноды, платёжки и хостинги. Темы хранятся в GitHub
-            Discussions проекта и появляются здесь в течение 15 минут.
+            Discussions проекта и появляются здесь через пару минут.
           </p>
         </div>
         <div className="forum-actions">

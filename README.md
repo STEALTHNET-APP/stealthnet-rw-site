@@ -34,4 +34,4 @@ npm run build
 
 ## Публикация
 
-Workflow `.github/workflows/pages.yml` собирает сайт и публикует его на GitHub Pages после каждого push в `main` и каждые 15 минут, чтобы новые темы и ответы появлялись на сайте.
+Workflow `.github/workflows/pages.yml` собирает сайт и публикует его на GitHub Pages после каждого push в `main` и по запросу из STEALTHNET-RW-SYSTEM: тамошний workflow «Forum to site» запускает сборку при каждой новой теме, ответе или правке на форуме, и они появляются на сайте через пару минут. Для этого в STEALTHNET-RW-SYSTEM есть секрет `SITE_DISPATCH_TOKEN` — fine-grained токен только на этот репозиторий с правом Actions: Read and write. Запуск по расписанию оставлен запасным.
