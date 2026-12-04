@@ -1,0 +1,1121 @@
+{
+ "sample": true,
+ "repository": "STEALTHNET-APP/STEALTHNET-RW-SYSTEM",
+ "repoNodeId": "R_sample",
+ "fetchedAt": "2026-12-04T09:30:00Z",
+ "categories": [
+  {
+   "id": "DIC_sample01",
+   "slug": "announcements",
+   "name": "Объявления",
+   "description": "Новости проекта, релизы и важные изменения.",
+   "answerable": false
+  },
+  {
+   "id": "DIC_sample02",
+   "slug": "general",
+   "name": "Установка и обновление панели",
+   "description": "Установка, переезд на другой сервер, обновления и ошибки при запуске.",
+   "answerable": false
+  },
+  {
+   "id": "DIC_sample03",
+   "slug": "remnawave-nody-i-protokoly",
+   "name": "Remnawave, ноды и протоколы",
+   "description": "Подключение к Remnawave, ноды, сквады и протоколы.",
+   "answerable": false
+  },
+  {
+   "id": "DIC_sample04",
+   "slug": "blokirovki-i-obhod",
+   "name": "Блокировки и обход",
+   "description": "Что блокируют провайдеры и какие настройки помогают.",
+   "answerable": false
+  },
+  {
+   "id": "DIC_sample05",
+   "slug": "platyozhki-i-kassy",
+   "name": "Платёжки и кассы",
+   "description": "Платёжные системы, вебхуки, возвраты и автопродление.",
+   "answerable": false
+  },
+  {
+   "id": "DIC_sample06",
+   "slug": "bot-kabinet-i-mini-prilozhenie",
+   "name": "Бот, кабинет и мини-приложение",
+   "description": "Telegram-бот, личный кабинет и мини-приложение.",
+   "answerable": false
+  },
+  {
+   "id": "DIC_sample07",
+   "slug": "show-and-tell",
+   "name": "Модули",
+   "description": "Встроенные и внешние модули, разработка своих.",
+   "answerable": false
+  },
+  {
+   "id": "DIC_sample08",
+   "slug": "servery-i-hostingi",
+   "name": "Серверы и хостинги",
+   "description": "Серверы под панель и ноды, опыт с хостингами.",
+   "answerable": false
+  },
+  {
+   "id": "DIC_sample09",
+   "slug": "prodvizhenie-i-reklama",
+   "name": "Продвижение и реклама",
+   "description": "Реклама, рефералы, акции и рассылки.",
+   "answerable": false
+  },
+  {
+   "id": "DIC_sample10",
+   "slug": "q-a",
+   "name": "Вопросы и ответы",
+   "description": "Короткие вопросы по работе панели. Лучший ответ отмечается в теме.",
+   "answerable": true
+  },
+  {
+   "id": "DIC_sample11",
+   "slug": "ideas",
+   "name": "Идеи и предложения",
+   "description": "Чего не хватает в панели и что стоит улучшить.",
+   "answerable": false
+  }
+ ],
+ "pinned": [
+  101
+ ],
+ "discussions": [
+  {
+   "number": 95,
+   "title": "Как поменять текст кнопок в боте?",
+   "url": "https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/discussions/95",
+   "category": "DIC_sample10",
+   "createdAt": "2026-12-04T07:10:00Z",
+   "updatedAt": "2026-12-04T07:10:00Z",
+   "activityAt": "2026-12-04T07:10:00Z",
+   "author": {
+    "login": "orbit-admin",
+    "avatar": "",
+    "url": "",
+    "team": false
+   },
+   "html": "<p dir=\"auto\">Нужно переименовать пару кнопок главного меню бота. Где это делается?</p>",
+   "upvotes": 0,
+   "answered": false,
+   "locked": false,
+   "closed": false,
+   "commentCount": 0,
+   "answers": 0,
+   "comments": [],
+   "complete": true
+  },
+  {
+   "number": 94,
+   "title": "Вебхук приходит, а оплата остаётся в ожидании",
+   "url": "https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/discussions/94",
+   "category": "DIC_sample05",
+   "createdAt": "2026-12-03T12:00:00Z",
+   "updatedAt": "2026-12-03T14:02:00Z",
+   "activityAt": "2026-12-03T14:02:00Z",
+   "author": {
+    "login": "kvant-net",
+    "avatar": "",
+    "url": "",
+    "team": false
+   },
+   "html": "<p dir=\"auto\">Платёжка показывает успешную оплату и отправленный вебхук, а в панели платёж висит в ожидании.</p>",
+   "upvotes": 0,
+   "answered": false,
+   "locked": false,
+   "closed": false,
+   "commentCount": 1,
+   "answers": 2,
+   "comments": [
+    {
+     "id": "DC_sample018",
+     "url": "https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/discussions/94#discussioncomment-90018",
+     "createdAt": "2026-12-03T13:15:00Z",
+     "author": {
+      "login": "sn-team",
+      "avatar": "",
+      "url": "",
+      "team": true
+     },
+     "html": "<p dir=\"auto\">Откройте журнал оплат и посмотрите, с каким статусом пришёл вебхук. Если там неверная подпись, секрет в панели не совпадает с секретом в кабинете платёжки.</p>",
+     "deleted": false,
+     "hidden": false,
+     "answer": false,
+     "upvotes": 0,
+     "replyCount": 1,
+     "replies": [
+      {
+       "id": "DC_sample017",
+       "url": "https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/discussions/94#discussioncomment-90017",
+       "createdAt": "2026-12-03T14:02:00Z",
+       "author": {
+        "login": "kvant-net",
+        "avatar": "",
+        "url": "",
+        "team": false
+       },
+       "html": "<p dir=\"auto\">Так и было: в панели стоял секрет от тестового магазина. Исправлено.</p>",
+       "deleted": false,
+       "hidden": false
+      }
+     ]
+    }
+   ],
+   "complete": true
+  },
+  {
+   "number": 90,
+   "title": "У части клиентов перестали подключаться через мобильный интернет",
+   "url": "https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/discussions/90",
+   "category": "DIC_sample04",
+   "createdAt": "2026-12-02T16:20:00Z",
+   "updatedAt": "2026-12-03T08:30:00Z",
+   "activityAt": "2026-12-03T08:30:00Z",
+   "author": {
+    "login": "tundra-host",
+    "avatar": "",
+    "url": "",
+    "team": false
+   },
+   "html": "<p dir=\"auto\">С вечера жалобы от клиентов одного мобильного оператора: через Wi-Fi всё работает, через мобильный интернет нет. Остальные операторы в порядке.</p>",
+   "upvotes": 0,
+   "answered": false,
+   "locked": false,
+   "closed": false,
+   "commentCount": 3,
+   "answers": 3,
+   "comments": [
+    {
+     "id": "DC_sample014",
+     "url": "https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/discussions/90#discussioncomment-90014",
+     "createdAt": "2026-12-02T17:05:00Z",
+     "author": {
+      "login": "lowping",
+      "avatar": "",
+      "url": "",
+      "team": false
+     },
+     "html": "<p dir=\"auto\">Сравните ноды: если не работает только одна, проблема скорее в её адресе, чем в протоколе.</p>",
+     "deleted": false,
+     "hidden": false,
+     "answer": false,
+     "upvotes": 0,
+     "replyCount": 0,
+     "replies": []
+    },
+    {
+     "id": "DC_sample015",
+     "url": "https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/discussions/90#discussioncomment-90015",
+     "createdAt": "2026-12-02T19:40:00Z",
+     "author": {
+      "login": "northgate-ops",
+      "avatar": "",
+      "url": "",
+      "team": false
+     },
+     "html": "<p dir=\"auto\">У нас похожее было неделю назад. Помогла отдельная нода с другим адресом для этого оператора.</p>",
+     "deleted": false,
+     "hidden": false,
+     "answer": false,
+     "upvotes": 0,
+     "replyCount": 0,
+     "replies": []
+    },
+    {
+     "id": "DC_sample016",
+     "url": "https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/discussions/90#discussioncomment-90016",
+     "createdAt": "2026-12-03T08:30:00Z",
+     "author": {
+      "login": "tundra-host",
+      "avatar": "",
+      "url": "",
+      "team": false
+     },
+     "html": "<p dir=\"auto\">Подняли ещё одну ноду, жалобы прекратились. Спасибо.</p>",
+     "deleted": false,
+     "hidden": false,
+     "answer": false,
+     "upvotes": 0,
+     "replyCount": 0,
+     "replies": []
+    }
+   ],
+   "complete": true
+  },
+  {
+   "number": 92,
+   "title": "Проверка подключения к Remnawave пишет 401",
+   "url": "https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/discussions/92",
+   "category": "DIC_sample03",
+   "createdAt": "2026-12-03T06:40:00Z",
+   "updatedAt": "2026-12-03T07:58:00Z",
+   "activityAt": "2026-12-03T07:58:00Z",
+   "author": {
+    "login": "quietwave",
+    "avatar": "",
+    "url": "",
+    "team": false
+   },
+   "html": "<p dir=\"auto\">В «Настройки → Remnawave» указаны адрес и токен, а «Проверить подключение» отвечает 401. Адрес точно правильный.</p>",
+   "upvotes": 0,
+   "answered": false,
+   "locked": false,
+   "closed": false,
+   "commentCount": 1,
+   "answers": 2,
+   "comments": [
+    {
+     "id": "DC_sample011",
+     "url": "https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/discussions/92#discussioncomment-90011",
+     "createdAt": "2026-12-03T07:25:00Z",
+     "author": {
+      "login": "pathfinder-vpn",
+      "avatar": "",
+      "url": "",
+      "team": false
+     },
+     "html": "<p dir=\"auto\">401 — это токен. Его создают в Remnawave в разделе «API-токены». Похоже, скопирован не целиком.</p>",
+     "deleted": false,
+     "hidden": false,
+     "answer": false,
+     "upvotes": 0,
+     "replyCount": 1,
+     "replies": [
+      {
+       "id": "DC_sample010",
+       "url": "https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/discussions/92#discussioncomment-90010",
+       "createdAt": "2026-12-03T07:58:00Z",
+       "author": {
+        "login": "quietwave",
+        "avatar": "",
+        "url": "",
+        "team": false
+       },
+       "html": "<p dir=\"auto\">Точно, не хватало последних символов. Теперь всё зелёное.</p>",
+       "deleted": false,
+       "hidden": false
+      }
+     ]
+    }
+   ],
+   "complete": true
+  },
+  {
+   "number": 91,
+   "title": "Где выбрать валюту магазина?",
+   "url": "https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/discussions/91",
+   "category": "DIC_sample10",
+   "createdAt": "2026-12-02T20:30:00Z",
+   "updatedAt": "2026-12-02T21:40:00Z",
+   "activityAt": "2026-12-02T21:40:00Z",
+   "author": {
+    "login": "tundra-host",
+    "avatar": "",
+    "url": "",
+    "team": false
+   },
+   "html": "<p dir=\"auto\">Хочу принимать оплату в долларах. Где это настраивается?</p>",
+   "upvotes": 0,
+   "answered": true,
+   "locked": false,
+   "closed": false,
+   "commentCount": 2,
+   "answers": 2,
+   "comments": [
+    {
+     "id": "DC_sample027",
+     "url": "https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/discussions/91#discussioncomment-90027",
+     "createdAt": "2026-12-02T21:05:00Z",
+     "author": {
+      "login": "sn-team",
+      "avatar": "",
+      "url": "",
+      "team": true
+     },
+     "html": "<p dir=\"auto\">В «Настройки → Оплата». Выбирайте валюту до создания тарифов.</p>",
+     "deleted": false,
+     "hidden": false,
+     "answer": true,
+     "upvotes": 3,
+     "replyCount": 0,
+     "replies": []
+    },
+    {
+     "id": "DC_sample028",
+     "url": "https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/discussions/91#discussioncomment-90028",
+     "createdAt": "2026-12-02T21:40:00Z",
+     "author": {
+      "login": "quietwave",
+      "avatar": "",
+      "url": "",
+      "team": false
+     },
+     "html": "<p dir=\"auto\">Подтверждаю, у нас всё в $ с самого начала.</p>",
+     "deleted": false,
+     "hidden": false,
+     "answer": false,
+     "upvotes": 0,
+     "replyCount": 0,
+     "replies": []
+    }
+   ],
+   "complete": true
+  },
+  {
+   "number": 88,
+   "title": "Установщик останавливается на выпуске сертификата",
+   "url": "https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/discussions/88",
+   "category": "DIC_sample02",
+   "createdAt": "2026-12-02T07:15:00Z",
+   "updatedAt": "2026-12-02T10:02:00Z",
+   "activityAt": "2026-12-02T10:02:00Z",
+   "author": {
+    "login": "northgate-ops",
+    "avatar": "",
+    "url": "",
+    "team": false
+   },
+   "html": "<p dir=\"auto\">Ставлю панель на чистый сервер, домен направлен, а установщик доходит до сертификата и останавливается с ошибкой. Remnawave стоит на этом же сервере.</p>\n<div class=\"highlight highlight-source-shell notranslate position-relative overflow-auto\" dir=\"auto\"><pre>Ошибка выпуска сертификата: порт 80 занят</pre><div class=\"zeroclipboard-container\"><clipboard-copy aria-label=\"Copy\" class=\"ClipboardButton btn btn-invisible js-clipboard-copy m-2 p-0\" data-copy-feedback=\"Copied!\" data-tooltip-direction=\"w\" value=\"Ошибка выпуска сертификата: порт 80 занят\" tabindex=\"0\" role=\"button\"><svg aria-hidden=\"true\" height=\"16\" viewBox=\"0 0 16 16\" version=\"1.1\" width=\"16\" class=\"octicon octicon-copy js-clipboard-copy-icon\"><path d=\"M0 6.75C0 5.784.784 5 1.75 5h1.5\"></path></svg></clipboard-copy></div></div>",
+   "upvotes": 0,
+   "answered": false,
+   "locked": false,
+   "closed": false,
+   "commentCount": 2,
+   "answers": 4,
+   "comments": [
+    {
+     "id": "DC_sample004",
+     "url": "https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/discussions/88#discussioncomment-90004",
+     "createdAt": "2026-12-02T07:52:00Z",
+     "author": {
+      "login": "lowping",
+      "avatar": "",
+      "url": "",
+      "team": false
+     },
+     "html": "<p dir=\"auto\">Порт 80 свободен? Если там уже работает nginx от Remnawave, сертификат так не выпустится.</p>",
+     "deleted": false,
+     "hidden": false,
+     "answer": false,
+     "upvotes": 0,
+     "replyCount": 1,
+     "replies": [
+      {
+       "id": "DC_sample003",
+       "url": "https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/discussions/88#discussioncomment-90003",
+       "createdAt": "2026-12-02T08:10:00Z",
+       "author": {
+        "login": "northgate-ops",
+        "avatar": "",
+        "url": "",
+        "team": false
+       },
+       "html": "<p dir=\"auto\">Да, там nginx. Его надо убирать?</p>",
+       "deleted": false,
+       "hidden": false
+      }
+     ]
+    },
+    {
+     "id": "DC_sample006",
+     "url": "https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/discussions/88#discussioncomment-90006",
+     "createdAt": "2026-12-02T09:20:00Z",
+     "author": {
+      "login": "sn-team",
+      "avatar": "",
+      "url": "",
+      "team": true
+     },
+     "html": "<p dir=\"auto\">Убирать не нужно. Установщик кладёт готовый блок для nginx и Caddy в <code class=\"notranslate\">deploy/proxy-snippet.txt</code>: добавьте его в конфиг nginx и запустите установщик ещё раз, он продолжит с того же места.</p>",
+     "deleted": false,
+     "hidden": false,
+     "answer": false,
+     "upvotes": 0,
+     "replyCount": 1,
+     "replies": [
+      {
+       "id": "DC_sample005",
+       "url": "https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/discussions/88#discussioncomment-90005",
+       "createdAt": "2026-12-02T10:02:00Z",
+       "author": {
+        "login": "northgate-ops",
+        "avatar": "",
+        "url": "",
+        "team": false
+       },
+       "html": "<p dir=\"auto\">Заработало, спасибо.</p>",
+       "deleted": false,
+       "hidden": false
+      }
+     ]
+    }
+   ],
+   "complete": true
+  },
+  {
+   "number": 86,
+   "title": "Мини-приложение открывается белым экраном",
+   "url": "https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/discussions/86",
+   "category": "DIC_sample06",
+   "createdAt": "2026-12-01T18:20:00Z",
+   "updatedAt": "2026-12-01T19:42:00Z",
+   "activityAt": "2026-12-01T19:42:00Z",
+   "author": {
+    "login": "lowping",
+    "avatar": "",
+    "url": "",
+    "team": false
+   },
+   "html": "<p dir=\"auto\">Бот работает, а кнопка мини-приложения открывает пустой белый экран.</p>",
+   "upvotes": 0,
+   "answered": false,
+   "locked": false,
+   "closed": false,
+   "commentCount": 1,
+   "answers": 2,
+   "comments": [
+    {
+     "id": "DC_sample021",
+     "url": "https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/discussions/86#discussioncomment-90021",
+     "createdAt": "2026-12-01T19:00:00Z",
+     "author": {
+      "login": "pathfinder-vpn",
+      "avatar": "",
+      "url": "",
+      "team": false
+     },
+     "html": "<p dir=\"auto\">Адрес сайта панели с https? Без него Telegram мини-приложение не откроет. Сверьте адрес в настройках панели.</p>",
+     "deleted": false,
+     "hidden": false,
+     "answer": false,
+     "upvotes": 0,
+     "replyCount": 1,
+     "replies": [
+      {
+       "id": "DC_sample020",
+       "url": "https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/discussions/86#discussioncomment-90020",
+       "createdAt": "2026-12-01T19:42:00Z",
+       "author": {
+        "login": "lowping",
+        "avatar": "",
+        "url": "",
+        "team": false
+       },
+       "html": "<p dir=\"auto\">Там был http. После замены на https открывается.</p>",
+       "deleted": false,
+       "hidden": false
+      }
+     ]
+    }
+   ],
+   "complete": true
+  },
+  {
+   "number": 87,
+   "title": "Работает ли вход в кабинет через Яндекс?",
+   "url": "https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/discussions/87",
+   "category": "DIC_sample10",
+   "createdAt": "2026-12-01T09:00:00Z",
+   "updatedAt": "2026-12-01T10:20:00Z",
+   "activityAt": "2026-12-01T10:20:00Z",
+   "author": {
+    "login": "kvant-net",
+    "avatar": "",
+    "url": "",
+    "team": false
+   },
+   "html": "<p dir=\"auto\">Клиенты спрашивают, можно ли входить в кабинет через Яндекс, а не по почте.</p>",
+   "upvotes": 0,
+   "answered": true,
+   "locked": false,
+   "closed": false,
+   "commentCount": 1,
+   "answers": 1,
+   "comments": [
+    {
+     "id": "DC_sample029",
+     "url": "https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/discussions/87#discussioncomment-90029",
+     "createdAt": "2026-12-01T10:20:00Z",
+     "author": {
+      "login": "pathfinder-vpn",
+      "avatar": "",
+      "url": "",
+      "team": false
+     },
+     "html": "<p dir=\"auto\">Да, это модуль «Вход через Google, Apple и Яндекс». Кнопка появляется, когда заданы ключи и у сайта адрес с https.</p>",
+     "deleted": false,
+     "hidden": false,
+     "answer": true,
+     "upvotes": 2,
+     "replyCount": 0,
+     "replies": []
+    }
+   ],
+   "complete": true
+  },
+  {
+   "number": 84,
+   "title": "Переезд панели на новый сервер",
+   "url": "https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/discussions/84",
+   "category": "DIC_sample02",
+   "createdAt": "2026-11-29T15:30:00Z",
+   "updatedAt": "2026-11-29T18:05:00Z",
+   "activityAt": "2026-11-29T18:05:00Z",
+   "author": {
+    "login": "kvant-net",
+    "avatar": "",
+    "url": "",
+    "team": false
+   },
+   "html": "<p dir=\"auto\">Хочу перенести панель к другому хостеру. Достаточно перенести базу и поменять A-запись домена, или есть подводные камни?</p>",
+   "upvotes": 0,
+   "answered": false,
+   "locked": false,
+   "closed": false,
+   "commentCount": 1,
+   "answers": 1,
+   "comments": [
+    {
+     "id": "DC_sample007",
+     "url": "https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/discussions/84#discussioncomment-90007",
+     "createdAt": "2026-11-29T18:05:00Z",
+     "author": {
+      "login": "orbit-admin",
+      "avatar": "",
+      "url": "",
+      "team": false
+     },
+     "html": "<p dir=\"auto\">Переезжали в прошлом месяце: поставили панель на новый сервер, восстановили копию базы, потом переключили домен. Клиенты ничего не заметили.</p>",
+     "deleted": false,
+     "hidden": false,
+     "answer": false,
+     "upvotes": 0,
+     "replyCount": 0,
+     "replies": []
+    }
+   ],
+   "complete": true
+  },
+  {
+   "number": 83,
+   "title": "Выгрузка клиентов в CSV",
+   "url": "https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/discussions/83",
+   "category": "DIC_sample11",
+   "createdAt": "2026-11-28T10:30:00Z",
+   "updatedAt": "2026-11-29T08:20:00Z",
+   "activityAt": "2026-11-29T08:20:00Z",
+   "author": {
+    "login": "orbit-admin",
+    "avatar": "",
+    "url": "",
+    "team": false
+   },
+   "html": "<p dir=\"auto\">Хотелось бы выгружать список клиентов с подписками в CSV, чтобы сверять с бухгалтерией.</p>",
+   "upvotes": 12,
+   "answered": false,
+   "locked": false,
+   "closed": false,
+   "commentCount": 2,
+   "answers": 2,
+   "comments": [
+    {
+     "id": "DC_sample030",
+     "url": "https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/discussions/83#discussioncomment-90030",
+     "createdAt": "2026-11-28T12:00:00Z",
+     "author": {
+      "login": "northgate-ops",
+      "avatar": "",
+      "url": "",
+      "team": false
+     },
+     "html": "<p dir=\"auto\">Поддерживаю, раз в месяц сверяем руками.</p>",
+     "deleted": false,
+     "hidden": false,
+     "answer": false,
+     "upvotes": 0,
+     "replyCount": 0,
+     "replies": []
+    },
+    {
+     "id": "DC_sample031",
+     "url": "https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/discussions/83#discussioncomment-90031",
+     "createdAt": "2026-11-29T08:20:00Z",
+     "author": {
+      "login": "kvant-net",
+      "avatar": "",
+      "url": "",
+      "team": false
+     },
+     "html": "<p dir=\"auto\">И оплаты за период тоже.</p>",
+     "deleted": false,
+     "hidden": false,
+     "answer": false,
+     "upvotes": 0,
+     "replyCount": 0,
+     "replies": []
+    }
+   ],
+   "complete": true
+  },
+  {
+   "number": 81,
+   "title": "Пример модуля hello: где взять ключ API",
+   "url": "https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/discussions/81",
+   "category": "DIC_sample07",
+   "createdAt": "2026-11-27T14:00:00Z",
+   "updatedAt": "2026-11-27T15:10:00Z",
+   "activityAt": "2026-11-27T15:10:00Z",
+   "author": {
+    "login": "pathfinder-vpn",
+    "avatar": "",
+    "url": "",
+    "team": false
+   },
+   "html": "<p dir=\"auto\">Ставлю пример внешнего модуля. Адрес в <code class=\"notranslate\">module.json</code> заменён, файл загружен, а где взять <code class=\"notranslate\">SN_API_KEY</code> для запуска?</p>",
+   "upvotes": 0,
+   "answered": false,
+   "locked": false,
+   "closed": false,
+   "commentCount": 1,
+   "answers": 1,
+   "comments": [
+    {
+     "id": "DC_sample022",
+     "url": "https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/discussions/81#discussioncomment-90022",
+     "createdAt": "2026-11-27T15:10:00Z",
+     "author": {
+      "login": "sn-team",
+      "avatar": "",
+      "url": "",
+      "team": true
+     },
+     "html": "<p dir=\"auto\">Ключ API и секрет подписи панель показывает один раз, сразу после установки модуля. Сохраните их в этот момент и передайте в переменные <code class=\"notranslate\">SN_API_KEY</code> и <code class=\"notranslate\">SN_SIGNING_SECRET</code>.</p>",
+     "deleted": false,
+     "hidden": false,
+     "answer": false,
+     "upvotes": 0,
+     "replyCount": 0,
+     "replies": []
+    }
+   ],
+   "complete": true
+  },
+  {
+   "number": 80,
+   "title": "Рассылки с учётом часового пояса клиента",
+   "url": "https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/discussions/80",
+   "category": "DIC_sample11",
+   "createdAt": "2026-11-25T19:00:00Z",
+   "updatedAt": "2026-11-26T08:45:00Z",
+   "activityAt": "2026-11-26T08:45:00Z",
+   "author": {
+    "login": "lowping",
+    "avatar": "",
+    "url": "",
+    "team": false
+   },
+   "html": "<p dir=\"auto\">Клиенты в разных часовых поясах. Было бы удобно отправлять рассылку в 12:00 по местному времени каждого.</p>",
+   "upvotes": 7,
+   "answered": false,
+   "locked": false,
+   "closed": false,
+   "commentCount": 1,
+   "answers": 1,
+   "comments": [
+    {
+     "id": "DC_sample032",
+     "url": "https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/discussions/80#discussioncomment-90032",
+     "createdAt": "2026-11-26T08:45:00Z",
+     "author": {
+      "login": "quietwave",
+      "avatar": "",
+      "url": "",
+      "team": false
+     },
+     "html": "<p dir=\"auto\">Плюс, ночные уведомления раздражают.</p>",
+     "deleted": false,
+     "hidden": false,
+     "answer": false,
+     "upvotes": 0,
+     "replyCount": 0,
+     "replies": []
+    }
+   ],
+   "complete": true
+  },
+  {
+   "number": 97,
+   "title": "Перед обновлением делайте резервную копию базы",
+   "url": "https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/discussions/97",
+   "category": "DIC_sample01",
+   "createdAt": "2026-11-26T08:30:00Z",
+   "updatedAt": "2026-11-26T08:30:00Z",
+   "activityAt": "2026-11-26T08:30:00Z",
+   "author": {
+    "login": "sn-team",
+    "avatar": "",
+    "url": "",
+    "team": true
+   },
+   "html": "<p dir=\"auto\">Если обновляетесь сразу через несколько версий, сначала сохраните резервную копию базы. Это займёт пару минут и спасёт данные, если что-то пойдёт не так.</p>\n<p dir=\"auto\">Порядок такой:</p>\n<ul class=\"contains-task-list\">\n<li class=\"task-list-item\"><input type=\"checkbox\" id=\"\" disabled=\"\" class=\"task-list-item-checkbox\" checked=\"\"> Сохранить копию базы.</li>\n<li class=\"task-list-item\"><input type=\"checkbox\" id=\"\" disabled=\"\" class=\"task-list-item-checkbox\" checked=\"\"> Прочитать заметки к релизам между версиями.</li>\n<li class=\"task-list-item\"><input type=\"checkbox\" id=\"\" disabled=\"\" class=\"task-list-item-checkbox\"> Обновить панель из админки или повторным запуском установщика.</li>\n</ul>",
+   "upvotes": 0,
+   "answered": false,
+   "locked": false,
+   "closed": false,
+   "commentCount": 0,
+   "answers": 0,
+   "comments": [],
+   "complete": true
+  },
+  {
+   "number": 79,
+   "title": "Обновление из админки: помощник не отвечает",
+   "url": "https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/discussions/79",
+   "category": "DIC_sample02",
+   "createdAt": "2026-11-24T11:00:00Z",
+   "updatedAt": "2026-11-24T14:45:00Z",
+   "activityAt": "2026-11-24T14:45:00Z",
+   "author": {
+    "login": "orbit-admin",
+    "avatar": "",
+    "url": "",
+    "team": false
+   },
+   "html": "<p dir=\"auto\">Нажимаю «Обновить», а панель пишет, что помощник для обновлений недоступен. Ставили давно, руками.</p>",
+   "upvotes": 0,
+   "answered": false,
+   "locked": false,
+   "closed": false,
+   "commentCount": 2,
+   "answers": 2,
+   "comments": [
+    {
+     "id": "DC_sample008",
+     "url": "https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/discussions/79#discussioncomment-90008",
+     "createdAt": "2026-11-24T12:30:00Z",
+     "author": {
+      "login": "sn-team",
+      "avatar": "",
+      "url": "",
+      "team": true
+     },
+     "html": "<p dir=\"auto\">Помощника ставит установщик. Запустите установщик ещё раз: повторный запуск ничего не перезаписывает и доставит недостающее.</p>",
+     "deleted": false,
+     "hidden": false,
+     "answer": false,
+     "upvotes": 0,
+     "replyCount": 0,
+     "replies": []
+    },
+    {
+     "id": "DC_sample009",
+     "url": "https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/discussions/79#discussioncomment-90009",
+     "createdAt": "2026-11-24T14:45:00Z",
+     "author": {
+      "login": "orbit-admin",
+      "avatar": "",
+      "url": "",
+      "team": false
+     },
+     "html": "<p dir=\"auto\">Помогло, кнопка обновления работает.</p>",
+     "deleted": false,
+     "hidden": false,
+     "answer": false,
+     "upvotes": 0,
+     "replyCount": 0,
+     "replies": []
+    }
+   ],
+   "complete": true
+  },
+  {
+   "number": 77,
+   "title": "Сколько ресурсов нужно панели на 2 000 клиентов",
+   "url": "https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/discussions/77",
+   "category": "DIC_sample08",
+   "createdAt": "2026-11-23T08:00:00Z",
+   "updatedAt": "2026-11-23T12:45:00Z",
+   "activityAt": "2026-11-23T12:45:00Z",
+   "author": {
+    "login": "northgate-ops",
+    "avatar": "",
+    "url": "",
+    "team": false
+   },
+   "html": "<p dir=\"auto\">Подбираю сервер под панель. Сколько памяти и ядер берёте при паре тысяч клиентов?</p>",
+   "upvotes": 0,
+   "answered": false,
+   "locked": false,
+   "closed": false,
+   "commentCount": 2,
+   "answers": 2,
+   "comments": [
+    {
+     "id": "DC_sample023",
+     "url": "https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/discussions/77#discussioncomment-90023",
+     "createdAt": "2026-11-23T09:30:00Z",
+     "author": {
+      "login": "kvant-net",
+      "avatar": "",
+      "url": "",
+      "team": false
+     },
+     "html": "<p dir=\"auto\">У нас 2 vCPU и 4 ГБ памяти, нагрузка небольшая.</p>",
+     "deleted": false,
+     "hidden": false,
+     "answer": false,
+     "upvotes": 0,
+     "replyCount": 0,
+     "replies": []
+    },
+    {
+     "id": "DC_sample024",
+     "url": "https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/discussions/77#discussioncomment-90024",
+     "createdAt": "2026-11-23T12:45:00Z",
+     "author": {
+      "login": "orbit-admin",
+      "avatar": "",
+      "url": "",
+      "team": false
+     },
+     "html": "<p dir=\"auto\">Похоже. Базу держим на том же сервере, раз в сутки копия уходит в облако.</p>",
+     "deleted": false,
+     "hidden": false,
+     "answer": false,
+     "upvotes": 0,
+     "replyCount": 0,
+     "replies": []
+    }
+   ],
+   "complete": true
+  },
+  {
+   "number": 75,
+   "title": "Какой процент реферальной программы ставите",
+   "url": "https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/discussions/75",
+   "category": "DIC_sample09",
+   "createdAt": "2026-11-22T17:30:00Z",
+   "updatedAt": "2026-11-23T07:50:00Z",
+   "activityAt": "2026-11-23T07:50:00Z",
+   "author": {
+    "login": "quietwave",
+    "avatar": "",
+    "url": "",
+    "team": false
+   },
+   "html": "<p dir=\"auto\">Запускаю рефералов. Какие проценты по уровням у вас работают?</p>",
+   "upvotes": 0,
+   "answered": false,
+   "locked": false,
+   "closed": false,
+   "commentCount": 2,
+   "answers": 2,
+   "comments": [
+    {
+     "id": "DC_sample025",
+     "url": "https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/discussions/75#discussioncomment-90025",
+     "createdAt": "2026-11-22T18:10:00Z",
+     "author": {
+      "login": "lowping",
+      "avatar": "",
+      "url": "",
+      "team": false
+     },
+     "html": "<p dir=\"auto\">10 % на первом уровне и 3 % на втором.</p>",
+     "deleted": false,
+     "hidden": false,
+     "answer": false,
+     "upvotes": 0,
+     "replyCount": 0,
+     "replies": []
+    },
+    {
+     "id": "DC_sample026",
+     "url": "https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/discussions/75#discussioncomment-90026",
+     "createdAt": "2026-11-23T07:50:00Z",
+     "author": {
+      "login": "tundra-host",
+      "avatar": "",
+      "url": "",
+      "team": false
+     },
+     "html": "<p dir=\"auto\">Мы сначала давали неделю подписки за приглашение, процент заходит лучше.</p>",
+     "deleted": false,
+     "hidden": false,
+     "answer": false,
+     "upvotes": 0,
+     "replyCount": 0,
+     "replies": []
+    }
+   ],
+   "complete": true
+  },
+  {
+   "number": 73,
+   "title": "Как не показывать часть нод на пробном периоде",
+   "url": "https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/discussions/73",
+   "category": "DIC_sample03",
+   "createdAt": "2026-11-21T10:10:00Z",
+   "updatedAt": "2026-11-22T09:15:00Z",
+   "activityAt": "2026-11-22T09:15:00Z",
+   "author": {
+    "login": "pathfinder-vpn",
+    "avatar": "",
+    "url": "",
+    "team": false
+   },
+   "html": "<p dir=\"auto\">Хочу, чтобы на пробном периоде клиенту были доступны только две страны, а после оплаты — все. Как это лучше сделать?</p>",
+   "upvotes": 0,
+   "answered": false,
+   "locked": false,
+   "closed": false,
+   "commentCount": 2,
+   "answers": 2,
+   "comments": [
+    {
+     "id": "DC_sample012",
+     "url": "https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/discussions/73#discussioncomment-90012",
+     "createdAt": "2026-11-21T13:30:00Z",
+     "author": {
+      "login": "tundra-host",
+      "avatar": "",
+      "url": "",
+      "team": false
+     },
+     "html": "<p dir=\"auto\">Сделайте в Remnawave отдельный сквад для пробного тарифа и добавьте в него только нужные ноды.</p>",
+     "deleted": false,
+     "hidden": false,
+     "answer": false,
+     "upvotes": 0,
+     "replyCount": 0,
+     "replies": []
+    },
+    {
+     "id": "DC_sample013",
+     "url": "https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/discussions/73#discussioncomment-90013",
+     "createdAt": "2026-11-22T09:15:00Z",
+     "author": {
+      "login": "lowping",
+      "avatar": "",
+      "url": "",
+      "team": false
+     },
+     "html": "<p dir=\"auto\">Так и делаем. После оплаты подписка переходит на сквад основного тарифа.</p>",
+     "deleted": false,
+     "hidden": false,
+     "answer": false,
+     "upvotes": 0,
+     "replyCount": 0,
+     "replies": []
+    }
+   ],
+   "complete": true
+  },
+  {
+   "number": 70,
+   "title": "Тестовая оплата перед запуском: на какую сумму",
+   "url": "https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/discussions/70",
+   "category": "DIC_sample05",
+   "createdAt": "2026-11-19T09:40:00Z",
+   "updatedAt": "2026-11-19T11:00:00Z",
+   "activityAt": "2026-11-19T11:00:00Z",
+   "author": {
+    "login": "orbit-admin",
+    "avatar": "",
+    "url": "",
+    "team": false
+   },
+   "html": "<p dir=\"auto\">Как проверяете платёжку перед запуском? Не хочется гонять настоящий тариф за $8.</p>",
+   "upvotes": 0,
+   "answered": false,
+   "locked": false,
+   "closed": false,
+   "commentCount": 1,
+   "answers": 1,
+   "comments": [
+    {
+     "id": "DC_sample019",
+     "url": "https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/discussions/70#discussioncomment-90019",
+     "createdAt": "2026-11-19T11:00:00Z",
+     "author": {
+      "login": "quietwave",
+      "avatar": "",
+      "url": "",
+      "team": false
+     },
+     "html": "<p dir=\"auto\">Делаю скрытый тариф за $1 на один день, оплачиваю его и потом выключаю.</p>",
+     "deleted": false,
+     "hidden": false,
+     "answer": false,
+     "upvotes": 0,
+     "replyCount": 0,
+     "replies": []
+    }
+   ],
+   "complete": true
+  },
+  {
+   "number": 101,
+   "title": "Форум открыт: как задать вопрос, чтобы быстро получить ответ",
+   "url": "https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/discussions/101",
+   "category": "DIC_sample01",
+   "createdAt": "2026-11-18T09:00:00Z",
+   "updatedAt": "2026-11-18T13:05:00Z",
+   "activityAt": "2026-11-18T13:05:00Z",
+   "author": {
+    "login": "sn-team",
+    "avatar": "",
+    "url": "",
+    "team": true
+   },
+   "html": "<p dir=\"auto\">Здесь обсуждаем установку, настройку и опыт работы со STEALTHNET. Темы хранятся в GitHub Discussions проекта, писать можно с аккаунтом GitHub.</p>\n<div class=\"markdown-heading\" dir=\"auto\"><h2 tabindex=\"-1\" class=\"heading-element\" dir=\"auto\">Что указать в теме</h2><a id=\"user-content-что-указать-в-теме\" class=\"anchor\" aria-label=\"Permalink: Что указать в теме\" href=\"#что-указать-в-теме\"><svg class=\"octicon octicon-link\" viewBox=\"0 0 16 16\" version=\"1.1\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0\"></path></svg></a></div>\n<ul dir=\"auto\">\n<li>Версии панели и Remnawave.</li>\n<li>Что делали и что ожидали увидеть.</li>\n<li>Ошибку из журнала контейнера, без токенов и паролей.</li>\n</ul>\n<p dir=\"auto\">Последние строки журнала можно взять так:</p>\n<div class=\"highlight highlight-source-shell notranslate position-relative overflow-auto\" dir=\"auto\"><pre>docker compose logs --tail 100</pre><div class=\"zeroclipboard-container\"><clipboard-copy aria-label=\"Copy\" class=\"ClipboardButton btn btn-invisible js-clipboard-copy m-2 p-0\" data-copy-feedback=\"Copied!\" data-tooltip-direction=\"w\" value=\"docker compose logs --tail 100\" tabindex=\"0\" role=\"button\"><svg aria-hidden=\"true\" height=\"16\" viewBox=\"0 0 16 16\" version=\"1.1\" width=\"16\" class=\"octicon octicon-copy js-clipboard-copy-icon\"><path d=\"M0 6.75C0 5.784.784 5 1.75 5h1.5\"></path></svg></clipboard-copy></div></div>\n<blockquote>\n<p dir=\"auto\">Ключи API, токены бота и адреса серверов в темах не публикуйте.</p>\n</blockquote>\n<p dir=\"auto\">Перед вопросом загляните в <a href=\"https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/blob/main/docs/guide/README.md\" rel=\"nofollow\">руководство оператора</a> и в <a href=\"/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/releases\" rel=\"nofollow\">заметки к релизам</a>.</p>",
+   "upvotes": 0,
+   "answered": false,
+   "locked": false,
+   "closed": false,
+   "commentCount": 1,
+   "answers": 2,
+   "comments": [
+    {
+     "id": "DC_sample002",
+     "url": "https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/discussions/101#discussioncomment-90002",
+     "createdAt": "2026-11-18T12:40:00Z",
+     "author": {
+      "login": "kvant-net",
+      "avatar": "",
+      "url": "",
+      "team": false
+     },
+     "html": "<p dir=\"auto\">Журнал лучше вставлять текстом или файлом?</p>",
+     "deleted": false,
+     "hidden": false,
+     "answer": false,
+     "upvotes": 0,
+     "replyCount": 1,
+     "replies": [
+      {
+       "id": "DC_sample001",
+       "url": "https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM/discussions/101#discussioncomment-90001",
+       "createdAt": "2026-11-18T13:05:00Z",
+       "author": {
+        "login": "sn-team",
+        "avatar": "",
+        "url": "",
+        "team": true
+       },
+       "html": "<p dir=\"auto\">Короткий — текстом в блоке кода, его проще искать. Длинный — файлом.</p>",
+       "deleted": false,
+       "hidden": false
+      }
+     ]
+    }
+   ],
+   "complete": true
+  }
+ ]
+}
