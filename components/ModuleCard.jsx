@@ -1,47 +1,11 @@
 import Link from 'next/link'
-import {
-  BarChart3,
-  BookOpen,
-  CircleDot,
-  Download,
-  Gauge,
-  Gift,
-  KeyRound,
-  Layers,
-  Link2,
-  Mail,
-  MessageCircle,
-  MessagesSquare,
-  MousePointerClick,
-  Network,
-  PanelsTopLeft,
-  Paperclip,
-  Send,
-  ShieldCheck,
-  Ticket,
-  Trophy,
-} from 'lucide-react'
+import { Download, Layers, MessagesSquare, Server } from 'lucide-react'
+import { fileSize } from '../data/file-size'
 import './modules.css'
 
 const symbols = {
-  'message-circle': MessageCircle,
-  network: Network,
-  'chart-no-axes-column-increasing': BarChart3,
-  ticket: Ticket,
-  gift: Gift,
-  layers: Layers,
-  send: Send,
-  link: Link2,
-  'mouse-pointer-click': MousePointerClick,
-  trophy: Trophy,
-  disc: CircleDot,
-  mail: Mail,
+  server: Server,
   'messages-square': MessagesSquare,
-  paperclip: Paperclip,
-  'shield-check': ShieldCheck,
-  gauge: Gauge,
-  'panels-top-left': PanelsTopLeft,
-  'key-round': KeyRound,
 }
 
 export default function ModuleCard({ item }) {
@@ -62,30 +26,17 @@ export default function ModuleCard({ item }) {
         <p>{item.description}</p>
       </div>
       <div className="module-row-tools">
-        <span className="module-row-category">
-          {item.category || (item.kind === 'external' ? 'Внешний' : 'Встроенный')}
+        <span className="module-row-meta">
+          {item.version} · {fileSize(item.size)}
         </span>
-        {item.downloadUrl ? (
-          <a
-            className="module-row-action"
-            href={item.downloadUrl}
-            download={item.filename || true}
-            aria-label={`Скачать модуль «${item.title}»`}
-          >
-            <Download size={16} aria-hidden="true" />
-            {item.sourceExample ? 'Скачать ZIP' : 'Скачать модуль'}
-          </a>
-        ) : (
-          <Link
-            href={path + '#setup'}
-            prefetch={false}
-            className="module-row-action"
-            aria-label={`Как включить модуль «${item.title}»`}
-          >
-            <BookOpen size={16} aria-hidden="true" />
-            Как включить
-          </Link>
-        )}
+        <a
+          className="module-row-action"
+          href={item.downloadUrl}
+          aria-label={`Скачать ZIP модуля «${item.title}»`}
+        >
+          <Download size={16} aria-hidden="true" />
+          Скачать ZIP
+        </a>
       </div>
     </article>
   )

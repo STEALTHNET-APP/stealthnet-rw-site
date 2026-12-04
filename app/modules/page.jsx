@@ -1,23 +1,11 @@
 import Link from 'next/link'
-import CatalogBrowser from '../../components/CatalogBrowser'
+import ModuleCard from '../../components/ModuleCard'
 import { modules } from '../../data/modules'
 
 export const metadata = {
-  title: 'Каталог модулей',
-  description:
-    'Внешние и встроенные модули STEALTHNET для продаж, общения с клиентами и управления VPN-сервисом.',
+  title: 'Модули',
+  description: 'Модули STEALTHNET: автоустановка нод Remnawave и бот поддержки в Telegram.',
 }
-
-const groupOrder = ['Продажи', 'Маркетинг', 'Поддержка и связь', 'Защита', 'Учёт', 'Сайт и вход']
-
-function groupRank(name) {
-  const index = groupOrder.indexOf(name)
-  return index === -1 ? groupOrder.length : index
-}
-
-const categories = [...new Set(modules.map((entry) => entry.category).filter(Boolean))].sort(
-  (a, b) => groupRank(a) - groupRank(b) || a.localeCompare(b, 'ru'),
-)
 
 export default function ModulesPage() {
   return (
@@ -30,10 +18,18 @@ export default function ModulesPage() {
         <span aria-current="page">Модули</span>
       </nav>
       <header className="catalog-heading">
-        <h1>Каталог модулей</h1>
-        <p>Скачайте внешние модули или узнайте, как включить встроенные возможности панели.</p>
+        <h1>Модули</h1>
+        <p>
+          Модуль ставится архивом в админке: «Модули» → «Установить модуль». Панель проверит
+          подпись STEALTHNET, покажет, что получит модуль, и запустит его в отдельном контейнере
+          на своём сервере.
+        </p>
       </header>
-      <CatalogBrowser items={modules} categories={categories} />
+      <section className="module-index" aria-label="Модули">
+        {modules.map((item) => (
+          <ModuleCard item={item} key={item.slug} />
+        ))}
+      </section>
     </main>
   )
 }

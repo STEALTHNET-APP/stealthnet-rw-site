@@ -1,32 +1,12 @@
 import Link from 'next/link'
-import { BookOpen, Download, FileJson, SlidersHorizontal } from 'lucide-react'
+import { BookOpen, Download, ListOrdered } from 'lucide-react'
 import { repository } from '../data/project'
-import helloManifest from '../public/downloads/hello-module.json'
+import { fileSize } from '../data/file-size'
 import './modules.css'
 
-const builtInGuide = repository + '/blob/main/docs/guide/modules.md'
-const externalGuide = repository + '/blob/main/docs/MODULES.md'
-const helloGuide =
-  repository + '/tree/e40dced98d331f448a953030d0cfaf641f6b8f53/examples/module-hello'
-
-function fileSize(bytes) {
-  const format = new Intl.NumberFormat('ru', { maximumFractionDigits: 1 })
-  if (bytes < 1024) return format.format(bytes) + ' Б'
-  if (bytes < 1024 * 1024) return format.format(bytes / 1024) + ' КиБ'
-  return format.format(bytes / (1024 * 1024)) + ' МиБ'
-}
+const guide = repository + '/blob/main/docs/guide/modules.md#модуль-из-архива'
 
 export default function ModuleDetails({ item }) {
-  const builtin = item.kind === 'builtin'
-  const sample = item.sourceExample
-  const version = sample ? helloManifest.version : item.version
-  const guide = sample ? helloGuide : builtin ? builtInGuide : externalGuide
-  const guideLabel = sample
-    ? 'Пример в репозитории STEALTHNET на GitHub'
-    : builtin
-      ? 'Руководство по модулям'
-      : 'Руководство по внешним модулям'
-
   return (
     <main className="container module-detail">
       <nav className="module-breadcrumb" aria-label="Хлебные крошки">
@@ -43,113 +23,92 @@ export default function ModuleDetails({ item }) {
       <header className="detail-intro">
         <div>
           <h1>{item.title}</h1>
-          <p className="module-detail-lead">{item.description}</p>
+          <p className="module-detail-lead">{item.lead}</p>
           <div className="detail-actions">
-            {item.downloadUrl ? (
-              <a href={item.downloadUrl} download={item.filename || true}>
-                <Download size={17} aria-hidden="true" />
-                {sample ? 'Скачать исходники ZIP' : 'Скачать модуль'}
-              </a>
-            ) : (
-              <a href="#setup">
-                <SlidersHorizontal size={17} aria-hidden="true" />
-                Как включить
-              </a>
-            )}
-            {sample && (
-              <a href="/downloads/hello-module.json" download="module.json">
-                <FileJson size={17} aria-hidden="true" />
-                Скачать JSON
-              </a>
-            )}
+            <a href={item.downloadUrl}>
+              <Download size={17} aria-hidden="true" />
+              Скачать ZIP
+            </a>
+            <a href="#setup">
+              <ListOrdered size={17} aria-hidden="true" />
+              Установка
+            </a>
           </div>
         </div>
         <aside className="detail-spec" aria-label="Сведения о модуле">
           <h2>О модуле</h2>
           <dl>
             <div>
-              <dt>Тип</dt>
-              <dd>{sample ? 'Внешний пример' : builtin ? 'Встроенный' : 'Внешний'}</dd>
+              <dt>Версия</dt>
+              <dd>{item.version}</dd>
             </div>
-            {item.category && (
-              <div>
-                <dt>Категория</dt>
-                <dd>{item.category}</dd>
-              </div>
-            )}
-            {version && (
-              <div>
-                <dt>Версия</dt>
-                <dd>{version}</dd>
-              </div>
-            )}
-            {sample && (
-              <div>
-                <dt>Среда</dt>
-                <dd>Python 3.9+</dd>
-              </div>
-            )}
-            {builtin && (
-              <div>
-                <dt>В админке</dt>
-                <dd>{item.title}</dd>
-              </div>
-            )}
-            {!sample && item.filename && (
-              <div>
-                <dt>Файл</dt>
-                <dd>{item.filename}</dd>
-              </div>
-            )}
-            {Number.isFinite(item.size) && (
-              <div>
-                <dt>Размер</dt>
-                <dd>{fileSize(item.size)}</dd>
-              </div>
-            )}
+            <div>
+              <dt>Файл</dt>
+              <dd>{item.filename}</dd>
+            </div>
+            <div>
+              <dt>Размер</dt>
+              <dd>{fileSize(item.size)}</dd>
+            </div>
+            <div>
+              <dt>Страница в админке</dt>
+              <dd>{item.page}</dd>
+            </div>
+            <div>
+              <dt>Право администратора</dt>
+              <dd>{item.access}</dd>
+            </div>
           </dl>
         </aside>
       </header>
       <div className="detail-body">
-        {sample && (
-          <section id="setup">
-            <h2>Установка модуля</h2>
-            <ol className="detail-steps">
-              <li>
-                Распакуйте исходники. В <code>module.json</code> замените адрес{' '}
-                <code>http://127.0.0.1:8090</code> на HTTPS-адрес, по которому панель достучится
-                до <code>hello.py</code>.
-              </li>
-              <li>
-                В админке откройте «Модули → Установить модуль» и загрузите изменённый{' '}
-                <code>module.json</code>, а не ZIP. Проверьте события и права и подтвердите
-                установку.
-              </li>
-              <li>
-                Сохраните ключ API и секрет подписи: панель покажет их один раз. Запустите{' '}
-                <code>hello.py</code> с переменными <code>SN_PANEL_URL</code>,{' '}
-                <code>SN_API_KEY</code> и <code>SN_SIGNING_SECRET</code>, затем нажмите
-                «Проверить связь» в карточке модуля.
-              </li>
-            </ol>
-          </section>
-        )}
-        {builtin && (
-          <section id="setup">
-            <h2>Включение в панели</h2>
-            <ol className="detail-steps">
-              <li>Откройте раздел «Модули» в админке STEALTHNET.</li>
-              <li>
-                Найдите «{item.title}» и включите модуль, если он ещё выключен. Изменение
-                действует сразу.
-              </li>
-            </ol>
-            <p>{item.detail}</p>
-          </section>
-        )}
+        <section>
+          <h2>Что умеет</h2>
+          <ul className="detail-points">
+            {item.features.map((text) => (
+              <li key={text}>{text}</li>
+            ))}
+          </ul>
+        </section>
+        <section>
+          <h2>Что нужно</h2>
+          <ul className="detail-points">
+            {item.requirements.map((text) => (
+              <li key={text}>{text}</li>
+            ))}
+          </ul>
+        </section>
+        <section id="setup">
+          <h2>Установка</h2>
+          <ol className="detail-steps">
+            {item.setup.map((text) => (
+              <li key={text}>{text}</li>
+            ))}
+          </ol>
+        </section>
+        <section>
+          <h2>Что получит модуль</h2>
+          <ul className="detail-points">
+            {item.grants.map((text) => (
+              <li key={text}>{text}</li>
+            ))}
+          </ul>
+          <p>
+            Модуль работает в своём контейнере: корень только для чтения, нет доступа к базе
+            панели, файлам сервера и Docker, наружу он портов не открывает.
+          </p>
+        </section>
+        <section>
+          <h2>Обновление</h2>
+          <p>
+            Новая версия ставится в карточке модуля кнопкой «Обновить из архива» и запускается с
+            теми же данными. Если она не ответит, вернётся прежняя. Данные модулей в резервные
+            копии панели не входят.
+          </p>
+        </section>
         <a href={guide} className="detail-guide">
           <BookOpen size={16} aria-hidden="true" />
-          {guideLabel}
+          Модули из архива в руководстве STEALTHNET
         </a>
       </div>
     </main>

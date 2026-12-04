@@ -1,6 +1,6 @@
 # Сайт STEALTHNET RW SYSTEM
 
-Исходники сайта [rw.stealthnet.app](https://rw.stealthnet.app): обзор панели, установка, каталог модулей, история релизов и форум.
+Исходники сайта [rw.stealthnet.app](https://rw.stealthnet.app): обзор панели, установка, модули, история релизов и форум.
 
 Панель: [STEALTHNET-APP/STEALTHNET-RW-SYSTEM](https://github.com/STEALTHNET-APP/STEALTHNET-RW-SYSTEM).
 
@@ -18,6 +18,10 @@ npm run dev -- -p 4187
 ```bash
 npm run build
 ```
+
+## Модули
+
+Архивы модулей прикреплены к релизу [«Модули»](https://github.com/STEALTHNET-APP/stealthnet-rw-site/releases/tag/modules) и в git не хранятся. Описания, версии, имена файлов и размеры задаёт `data/modules.js`. Новая версия модуля: загрузить архив в релиз, удалить прежний и поправить запись в `data/modules.js`.
 
 ## Форум
 

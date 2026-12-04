@@ -7,15 +7,15 @@ export default function FeaturedModules({ items }) {
     <section className="container sh-modules" aria-labelledby="featured-modules">
       <div className="sh-section-head">
         <div>
-          <h2 id="featured-modules">Каталог модулей</h2>
-          <p>Расширения для подписок, продаж и работы с клиентами.</p>
+          <h2 id="featured-modules">Модули</h2>
+          <p>Ставятся архивом в админке и работают на сервере панели.</p>
         </div>
         <Link className="sh-catalog-link" href="/modules/" prefetch={false}>
           Все модули ({items.length}) <ArrowRight size={17} aria-hidden="true" />
         </Link>
       </div>
       <div>
-        {items.slice(0, 3).map((item) => (
+        {items.map((item) => (
           <ModuleCard item={item} key={item.slug} />
         ))}
       </div>
