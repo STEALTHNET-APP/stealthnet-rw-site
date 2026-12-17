@@ -6,7 +6,7 @@ const temporary = new URL(file.href + '.' + process.pid + '.tmp')
 const previous = JSON.parse(await readFile(file, 'utf8'))
 let feed
 try {
-  feed = await fetchReleases(previous)
+  feed = await fetchReleases(previous, process.env.GITHUB_TOKEN)
 } catch (error) {
   console.warn('GitHub недоступен. Используется сохранённый список релизов.', error.message)
   if (!previous.stale) feed = { ...previous, stale: true }

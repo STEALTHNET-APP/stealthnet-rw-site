@@ -32,6 +32,10 @@ npm run build
 
 Порядок и адреса разделов задаёт `data/forum-sections.js`. HTML из обсуждений очищается при сборке. Ответить в теме можно через виджет [giscus](https://giscus.app) или прямо на GitHub.
 
+## Релизы
+
+Перед сборкой `scripts/sync-releases.mjs` записывает список релизов в `data/release-snapshot.json`. Если задан `GITHUB_TOKEN`, запросы идут с ним: без токена GitHub даёт 60 запросов в час на адрес, а у раннеров адреса общие. В браузере `data/github-releases.mjs` работает без токена.
+
 ## Публикация
 
 Workflow `.github/workflows/pages.yml` собирает сайт и публикует его на GitHub Pages после каждого push в `main` и по запросу из STEALTHNET-RW-SYSTEM: тамошний workflow «Forum to site» запускает сборку при каждой новой теме, ответе или правке на форуме, и они появляются на сайте через пару минут. Для этого в STEALTHNET-RW-SYSTEM есть секрет `SITE_DISPATCH_TOKEN` — fine-grained токен только на этот репозиторий с правом Actions: Read and write. Запуск по расписанию оставлен запасным.

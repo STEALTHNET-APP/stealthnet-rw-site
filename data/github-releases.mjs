@@ -21,9 +21,11 @@ function publicRelease(record) {
   }
 }
 
-async function getJson(url) {
+async function getJson(url, token) {
+  const headers = { Accept: 'application/vnd.github+json' }
+  if (token) headers.Authorization = 'Bearer ' + token
   const response = await fetch(url, {
-    headers: { Accept: 'application/vnd.github+json' },
+    headers,
     credentials: 'omit',
     signal: AbortSignal.timeout(8000),
   })
@@ -35,14 +37,14 @@ async function getJson(url) {
   return response.json()
 }
 
-export async function fetchReleases(previous) {
+export async function fetchReleases(previous, token) {
   const [head, history] = await Promise.allSettled([
-    getJson(api + '/latest').then((record) => {
+    getJson(api + '/latest', token).then((record) => {
       const release = publicRelease(record)
       if (!release) throw new Error('Invalid latest release')
       return release
     }),
-    getJson(api + '?per_page=30').then((records) =>
+    getJson(api + '?per_page=30', token).then((records) =>
       records.map(publicRelease).filter(Boolean).slice(0, 6),
     ),
   ])
