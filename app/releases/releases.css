@@ -173,6 +173,13 @@
   padding: 1px 3px;
   font: 0.85em var(--mono);
 }
+.releases-link {
+  color: var(--accent);
+}
+.releases-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
 .releases-picture {
   display: block;
   width: 100%;

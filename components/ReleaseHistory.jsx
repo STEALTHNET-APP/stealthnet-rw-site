@@ -19,13 +19,31 @@ function releaseTitle(title, tag) {
   return prefix && [version, tag].includes(prefix[1]) ? title.slice(prefix[0].length) : title
 }
 
-function inlineNotes(text) {
+const noteLink = /(\[[^[\]\n]+\]\([^\s()]+\))/g
+const noteLinkParts = /^\[([^[\]\n]+)\]\(([^\s()]+)\)$/
+const webAddress = /^https?:\/\/[^\s<>"']+$/i
+
+function inlineMarks(text, key) {
   return text.split(/(`[^`\n]+`|\*\*[^*\n]+\*\*)/g).map((part, index) => {
     if (part.startsWith('`') && part.endsWith('`') && part.length > 2)
-      return <code key={index}>{part.slice(1, -1)}</code>
+      return <code key={`${key}-${index}`}>{part.slice(1, -1)}</code>
     if (part.startsWith('**') && part.endsWith('**') && part.length > 4)
-      return <strong key={index}>{part.slice(2, -2)}</strong>
+      return <strong key={`${key}-${index}`}>{part.slice(2, -2)}</strong>
     return part
+  })
+}
+
+function inlineNotes(text) {
+  return text.split(noteLink).flatMap((part, index) => {
+    const link = index % 2 === 1 && part.match(noteLinkParts)
+    if (!link) return inlineMarks(part, index)
+    const label = inlineMarks(link[1], index)
+    if (!webAddress.test(link[2])) return label
+    return (
+      <a key={index} className="releases-link" href={link[2]} target="_blank" rel="noopener noreferrer">
+        {label}
+      </a>
+    )
   })
 }
 
