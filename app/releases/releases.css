@@ -173,6 +173,14 @@
   padding: 1px 3px;
   font: 0.85em var(--mono);
 }
+.releases-picture {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+}
 .releases-compare {
   gap: 4px;
   color: var(--text);

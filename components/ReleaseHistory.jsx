@@ -1,6 +1,7 @@
 'use client'
 
 import { ArrowUpRight, ChevronDown } from 'lucide-react'
+import { repositoryId } from '../data/github-releases.mjs'
 import { repository } from '../data/project'
 import useProjectReleases from './useProjectReleases'
 
@@ -28,14 +29,47 @@ function inlineNotes(text) {
   })
 }
 
+const pictureLine = /^\s*(?:!\[[^[\]\n]*\]\([^\s()]+\)\s*)+$/
+const pictureItem = /!\[([^[\]\n]*)\]\(([^\s()]+)\)/g
+const pictureSource = new RegExp(
+  '^https://raw\\.githubusercontent\\.com/' +
+    repositoryId.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') +
+    '/[0-9a-f]{40}/docs/changes/media/[a-z0-9][a-z0-9.-]*\\.(?:jpe?g|png)$',
+)
+
+function pictures(lines) {
+  return lines
+    .flatMap((line) => [...line.matchAll(pictureItem)])
+    .filter((match) => pictureSource.test(match[2]))
+    .map((match) => ({ alt: match[1].trim(), src: match[2] }))
+}
+
 function NoteBody({ notes, title }) {
   const blocks = notes
     .trim()
     .replace(/\r\n?/g, '\n')
     .split(/\n\s*\n/)
+    .flatMap((block) => {
+      const lines = block.split('\n')
+      const shown = pictures(lines.filter((line) => pictureLine.test(line)))
+      const text = lines.filter((line) => !pictureLine.test(line)).join('\n')
+      return [...(text.trim() ? [text] : []), ...shown]
+    })
   return (
     <div className="releases-note-body">
       {blocks.map((block, index) => {
+        if (typeof block !== 'string') {
+          return (
+            <img
+              className="releases-picture"
+              key={index}
+              src={block.src}
+              alt={block.alt}
+              loading="lazy"
+              decoding="async"
+            />
+          )
+        }
         const heading = block.match(/^#{1,6}\s+([^\n]+)$/)
         if (heading) {
           if (heading[1].trim() === title) return null
